@@ -10,5 +10,8 @@
 # limitations under the License.
 
 group("hispark_aifly") {
-  deps = [ "kernel:build_kernel" ]
+  deps = [
+    "kernel:build_kernel",
+    "uboot:build_uboot",
+  ]
 }

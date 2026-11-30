@@ -8,7 +8,8 @@
 │	├── BUILD.gn               #编译框架GN文件
 │	├── kernel.mk              #用于配置内核编译交叉工具链、源码环境、defconfig等信息
 │	├── kernel_module_build.sh #内核编译入口shell脚本文件
-│	└── LICENSE                #许可证文件
+│	├── LICENSE                #许可证文件
+│	└── ws73                   #WS73驱动加载脚本insmod_ws73（vendor ws73/BUILD.gn安装到rootfs /bin，init.cfg执行exec /bin/insmod_ws73）
 ├── linux                      #Linux相关配置
 │   ├── config.gni             #用于描述产品样例所使用的单板、内核、工具链、编译器等信息
 │   └── LICENSE                #许可证文件

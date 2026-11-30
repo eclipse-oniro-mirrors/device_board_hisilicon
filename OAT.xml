@@ -83,6 +83,7 @@ Note:If the text contains special characters, please escape them according to th
 			<filefilter name="defaultPolicyFilter" desc="Filters for compatibility, license header policies">
 				<filteritem type="filepath" name="hispark_taurus/uboot/.*" desc="uboot"/>
 				<filteritem type="filepath" name="hispark_aries/uboot/.*" desc="uboot"/>
+				<filteritem type="filepath" name="hispark_aifly/uboot/.*" desc="uboot"/>
 				<filteritem type="filepath" name="hispark_taurus/linux/updater/.*" desc="updater config"/>
 				<filteritem type="filepath" name="hispark_taurus/linux/system/.*.xml" desc="burn config"/>
 				<filteritem type="filepath" name="hispark_taurus/linux/config.gni" desc="build config"/>
@@ -103,6 +104,7 @@ Note:If the text contains special characters, please escape them according to th
 				<filteritem type="filename" name="BUILD.gn" desc="Temp files"/>
 				<filteritem type="filepath" name="hispark_taurus/uboot/.*" desc="uboot"/>
 				<filteritem type="filepath" name="hispark_aries/uboot/.*" desc="uboot"/>
+				<filteritem type="filepath" name="hispark_aifly/uboot/.*" desc="uboot"/>
 				<filteritem type="filepath" name="hispark_taurus/linux/updater/.*" desc="updater config"/>
 				<filteritem type="filepath" name="hispark_taurus/linux/system/.*.xml" desc="burn config"/>
 				<filteritem type="filepath" name="hispark_taurus/linux/config.gni" desc="build config"/>
