@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: Apache-2.0
+#
+# Copyright (c) 2026 HiSilicon (Shanghai) Technologies Co., Ltd.
+
 # 本文件由原 sample/mpp/Makefile.param 迁移而来，随 Sensor 库一起编译，路径已按新位置调整。
 
 ifeq ($(PARAM_FILE), )
